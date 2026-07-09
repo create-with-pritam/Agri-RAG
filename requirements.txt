@@ -1,0 +1,27 @@
+# Core
+pandas
+numpy
+matplotlib
+
+# Jupyter
+jupyter
+ipykernel
+notebook
+
+# PDF Processing
+pypdf
+
+# Embeddings
+sentence-transformers
+
+# LangChain
+langchain
+langchain-community
+langchain-text-splitters
+
+# Vector Database
+faiss-cpu
+
+# Utilities
+tqdm
+python-dotenv

@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+env/
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Zip files
+*.zip
+
+# Python caches
+.pytest_cache/
+.mypy_cache/
+
+# Large datasets (if you don't want them on GitHub)
+data/
+
+# Model checkpoints
+models/
+
+# Vector database
+vectorstore/
+
+# Hugging Face cache
+.cache/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+env/
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Zip files
+*.zip
+
+# Python caches
+.pytest_cache/
+.mypy_cache/
+
+# Large datasets
+data/
+
+# Model checkpoints
+models/
+vectorstore/
+
+# Hugging Face cache
+.cache/
+
+# -------------------------
+# Ignore training outputs
+# -------------------------
+notebooks/qwen_lora_*/
+notebooks/qwen_lora_full/
+notebooks/results/
+notebooks/**/checkpoint-*/
