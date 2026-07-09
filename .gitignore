@@ -1,73 +1,76 @@
+# ==========================================================
 # Python
+# ==========================================================
 __pycache__/
 *.py[cod]
+*.pyo
 
-# Virtual environments
+# ==========================================================
+# Virtual Environments
+# ==========================================================
 env/
 venv/
 .venv/
 
-# Jupyter
+# ==========================================================
+# Jupyter Notebook
+# ==========================================================
 .ipynb_checkpoints/
 
+# ==========================================================
 # macOS
+# ==========================================================
 .DS_Store
 
-# Zip files
-*.zip
-
-# Python caches
+# ==========================================================
+# Python Cache
+# ==========================================================
 .pytest_cache/
 .mypy_cache/
-
-# Large datasets (if you don't want them on GitHub)
-data/
-
-# Model checkpoints
-models/
-
-# Vector database
-vectorstore/
-
-# Hugging Face cache
 .cache/
 
-# Python
-__pycache__/
-*.py[cod]
+# ==========================================================
+# Hugging Face Cache
+# ==========================================================
+huggingface/
 
-# Virtual environments
-env/
-venv/
-.venv/
+# ==========================================================
+# Training Checkpoints (Generated During LoRA Training)
+# ==========================================================
+**/checkpoint-*/
+**/optimizer.pt
+**/scheduler.pt
+**/trainer_state.json
+**/rng_state.pth
+**/training_args.bin
 
-# Jupyter
-.ipynb_checkpoints/
-
-# macOS
-.DS_Store
-
-# Zip files
+# ==========================================================
+# Large Temporary / Archive Files
+# ==========================================================
 *.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
 
-# Python caches
-.pytest_cache/
-.mypy_cache/
+# ==========================================================
+# TensorBoard Logs
+# ==========================================================
+runs/
+logs/
 
-# Large datasets
-data/
+# ==========================================================
+# VS Code
+# ==========================================================
+.vscode/
 
-# Model checkpoints
-models/
-vectorstore/
+# ==========================================================
+# PyCharm
+# ==========================================================
+.idea/
 
-# Hugging Face cache
-.cache/
-
-# -------------------------
-# Ignore training outputs
-# -------------------------
-notebooks/qwen_lora_*/
-notebooks/qwen_lora_full/
-notebooks/results/
-notebooks/**/checkpoint-*/
+# ==========================================================
+# Temporary Files
+# ==========================================================
+*.tmp
+*.log
